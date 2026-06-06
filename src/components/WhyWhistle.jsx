@@ -2,22 +2,22 @@ import '../styles/WhyWhistle.css'
 
 const WHY_FEATURES = [
   {
-    image: '/src/assets/9.png',
+    image: '/assets/9.png',
     title: 'Custom-made & invisible',
     description: 'Tailored for your teeth and smile with a clear, discreet appearance.',
   },
   {
-    image: '/src/assets/11.png',
+    image: '/assets/11.png',
     title: 'Predictable results',
     description: 'Advanced 3D modeling and AI technology for precise planning and predictable results.',
   },
   {
-    image: '/src/assets/10.png',
+    image: '/assets/10.png',
     title: 'Partnership with Clove Dental',
     description: 'Led by highly experienced Orthodontists of Clove Dental and Whistle that have corrected over 2 lakh smiles.',
   },
   {
-    image: '/src/assets/12.png',
+    image: '/assets/12.png',
     title: 'Unlimited Aligners*',
     description: 'Unlimited aligners and doctor consults at no extra cost.',
   },

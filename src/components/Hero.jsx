@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import '../styles/Hero.css'
-import Img from '../assets/smile.png'
+import Img from '/assets/smile.png'
 
 const stripItems = [
   'Our inaugural launch benefit',
