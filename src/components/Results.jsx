@@ -6,26 +6,26 @@ const CONCERN_MAP = [
   {
     concern: 'Gaps',
     duration: '8 months',
-    beforeImg: '/src/assets/1.jpg',
-    afterImg:  '/src/assets/2.jpg',
+    beforeImg: '/assets/1.jpg',
+    afterImg:  '/assets/2.jpg',
   },
   {
     concern: 'Crooked Teeth',
     duration: '8 months',
-    beforeImg: '/src/assets/3.jpg',
-    afterImg:  '/src/assets/4.jpg',
+    beforeImg: '/assets/3.jpg',
+    afterImg:  '/assets/4.jpg',
   },
   {
     concern: 'Open Bite',
     duration: '8 months',
-    beforeImg: '/src/assets/5.jpg',
-    afterImg:  '/src/assets/6.jpg',
+    beforeImg: '/assets/5.jpg',
+    afterImg:  '/assets/6.jpg',
   },
   {
     concern: 'Protruding Teeth',
     duration: '8 months',
-    beforeImg: '/src/assets/7.jpg',
-    afterImg:  '/src/assets/8.jpg',
+    beforeImg: '/assets/7.jpg',
+    afterImg:  '/assets/8.jpg',
   },
 ]
 
